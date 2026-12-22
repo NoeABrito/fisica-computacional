@@ -17,7 +17,7 @@ Este es un proyecto que funcionó como evaluación del curso de Introducción a 
 
 | Notebook | Resultado numérico | Referencia | Diferencia |
 |----------|-------------------|------------|------------|
-| Átomos hidrogenoides | Normalización con Simpson propio | Valor analítico (1) | < 2×10⁻⁵ |
+| Átomos hidrogenoides | Normalización con Simpson propio | Valor analítico (1) | < 10⁻8 |
 | Potencial de Morse | ωₑ = 2994.6 cm⁻¹ (HCl) | 2990.95 cm⁻¹ (NIST) | 0.1 % |
 | Trampa de Paul | Diagrama de estabilidad: 0.52 s vectorizado | 59.2 s con ciclos | 114× más rápido |
 | Trampa de Paul | Frecuencia secular numérica | Aproximación analítica | 0.19 % |
