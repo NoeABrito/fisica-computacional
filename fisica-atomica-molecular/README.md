@@ -10,7 +10,7 @@ Este es un proyecto que funcionó como evaluación del curso de Introducción a 
 | 1 | [Átomos hidrogenoides](notebooks/1_Atomos_hidrogenoides.ipynb) | Normalización, radio más probable y ⟨r⟩ | Regla de Simpson (Implementación propia, validada con la de SciPy) |
 | 2 |[Potencial de Morse](notebooks/2_Potencial_Morse.ipynb)|Estados ligados vibracionales de la molécula de HCl y comparación con datos experimentales | Método de Numerov-Cooley |
 | 3 | [Trampa lineal de Paul](notebooks/3_Trampa_Paul.ipynb) | Diagrama de estabilidad de la ecuación de Mathieu | Método de Runge-Kutta 4 con la matriz de monodromía vectorizada |
-| 4 | [Melaza óptica](notebooks/4_Melaza_Optica_Doppler.ipynbipynb) | Rozamiento y límite de temperatura Doppler para $^{87} \mathrm{Rb}$ | Comparación del modelo exacto y la aproximación de campo débil |
+| 4 | [Melaza óptica](notebooks/4_Melaza_Optica_Doppler.ipynb) | Rozamiento y límite de temperatura Doppler para $^{87} \mathrm{Rb}$ | Comparación del modelo exacto y la aproximación de campo débil |
 | 5 | [Cavidad de Fabry-Pérot](notebooks/5_Cavidad_Fabry_Perot.ipynb) | Rango espectral libre, fineza y desplazamiento de resonancias por cambio de índice de refracción | Variación de la función de Airy |
 
 ## Resultados principales
